@@ -1,7 +1,5 @@
 # Sistema de Cadastro de Usuários
 
-Aplicação simples em PHP que permite cadastrar usuários (nome e e-mail) e armazenar os dados no MySQL, utilizando Docker Compose para orquestração dos containers.
-
 ## 🚀 Tecnologias Utilizadas
 
 - **PHP 8.2** com Apache
@@ -30,18 +28,6 @@ Aplicação simples em PHP que permite cadastrar usuários (nome e e-mail) e arm
    http://localhost:8080
    ```
 
-## 📁 Estrutura do Projeto
-
-```
-.
-├── docker-compose.yml    # Configuração dos containers
-├── Dockerfile            # Configuração da imagem PHP
-├── init.sql              # Script de inicialização do banco
-├── config.php            # Configurações de conexão
-├── index.php             # Formulário e listagem de usuários
-├── process.php           # Processamento do formulário
-└── README.md             # Este arquivo
-```
 
 ## 🗄️ Banco de Dados
 
@@ -86,26 +72,4 @@ O banco de dados é criado automaticamente ao iniciar os containers. As credenci
   - User: usuario
   - Password: senha123
   - Database: usuarios_db
-
-## 📝 Funcionalidades
-
-- ✅ Cadastro de usuários com nome e e-mail
-- ✅ Validação de e-mail
-- ✅ Prevenção de e-mails duplicados
-- ✅ Listagem de todos os usuários cadastrados
-- ✅ Interface moderna e responsiva
-- ✅ Mensagens de sucesso e erro
-
-## 🔒 Segurança
-
-- Uso de prepared statements para prevenir SQL injection
-- Validação de dados no servidor
-- Sanitização de saída com `htmlspecialchars()`
-
-## 📞 Suporte
-
-Em caso de problemas, verifique:
-1. Se os containers estão rodando: `docker-compose ps`
-2. Os logs dos containers: `docker-compose logs`
-3. Se a porta 8080 está disponível
 

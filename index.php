@@ -23,7 +23,7 @@ $conn->close();
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Cadastro de Usuários</title>
 <style>
-    /* Reset básico */
+    
     * {
         margin: 0;
         padding: 0;
@@ -280,3 +280,4 @@ $conn->close();
 </div>
 </body>
 </html>
+
